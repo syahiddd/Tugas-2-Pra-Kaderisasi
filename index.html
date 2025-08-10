@@ -1,101 +1,126 @@
 <!DOCTYPE html>
 <html lang="id">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Biodata Diri</title>
-    <link rel="stylesheet" href="style.css">
-</head>
-<body>
-
-    <header>
-        <nav class="navbar">
-            <ul>
-                <li><a href="#about">Tentang Saya</a></li>
-                <li><a href="#experience">Pengalaman</a></li>
-                <li><a href="#education">Pendidikan</a></li>
-                <li><a href="#contact">Kontak</a></li>
-            </ul>
-        </nav>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Biodata Diri - Syahid Amanullah</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="navbar">
+      <nav>
+        <ul>
+          <li><a href="#about">Tentang</a></li>
+          <li><a href="#experience">Pengalaman</a></li>
+          <li><a href="#education">Pendidikan</a></li>
+          <li><a href="#contact">Kontak</a></li>
+        </ul>
+      </nav>
     </header>
 
-    <div class="container">
-        <section id="about" class="profile-section">
-            <div class="profile-photo">
-                <img src="foto-profil.jpg" alt="Foto Profil Anda">
-            </div>
-            <div class="profile-info">
-                <h1>Nama Anda</h1>
-                <h2>Web Developer Pemula</h2>
-                <p>
-                    Ini adalah paragraf tentang diri Anda (about me). Jelaskan siapa Anda, minat Anda, dan apa yang Anda harapkan. Paragraf ini harus menarik dan informatif.
-                </p>
-                <p>
-                    Anda bisa menambahkan lebih banyak paragraf di sini untuk memberikan detail yang lebih lengkap.
-                </p>
-            </div>
-        </section>
+    <main class="container">
+      <section id="about" class="profile-section">
+        <div class="profile-info">
+          <h1>Halo, saya <span class="highlight">Syahid</span></h1>
+          <p>
+            Saya adalah seorang mahasiswa teknik informatika yang sedang belajar html dan css. Saya memiliki ketertarikan di bidang web developer dan juga AI.
+          </p>
+        </div>
+        <div class="profile-photo">
+          <img src="images/profile picture.jpg" alt="Foto Profil Anda" />
+        </div>
+      </section>
 
-        <section id="experience">
-            <h2>Pengalaman</h2>
-            <ul>
-                <li>
-                    <h3>Posisi Jabatan (Tahun - Tahun)</h3>
-                    <p>
-                        Nama Perusahaan/Organisasi
-                    </p>
-                    <p>
-                        Deskripsi singkat tentang tanggung jawab dan pencapaian Anda.
-                    </p>
-                </li>
-                <li>
-                    <h3>Posisi Jabatan Lain (Tahun - Tahun)</h3>
-                    <p>
-                        Nama Perusahaan/Organisasi
-                    </p>
-                    <p>
-                        Deskripsi singkat tentang tanggung jawab dan pencapaian Anda.
-                    </p>
-                </li>
+      <section id="experience" class="card-section">
+        <h2 class="section-title">Pengalaman</h2>
+        <div class="card-list">
+          <div class="card">
+            <h3>Staff Frontend</h3>
+            <p class="company">PPLK ITERA 2025</p>
+            <ul class="experience-list">
+              <li>
+                Berkolaborasi dengan tim backend untuk mengintegrasikan API.
+              </li>
+              <li>
+                Merancang dan mengembangkan halaman web yang responsif untuk
+                berbagai perangkat.
+              </li>
+              <li>Meningkatkan kualitas kode melalui refactoring code.</li>
+              <li>Mengelola repositori menggunakan Git dan GitHub.</li>
             </ul>
-        </section>
+          </div>
+        </div>
+      </section>
 
-        <section id="education">
-            <h2>Pendidikan</h2>
-            <p>Ini adalah tabel riwayat pendidikan Anda.</p>
-            <table>
-                <thead>
-                    <tr>
-                        <th>Tingkat</th>
-                        <th>Nama Sekolah/Universitas</th>
-                        <th>Tahun Lulus</th>
-                    </tr>
-                </thead>
-                <tbody>
-                    <tr>
-                        <td>Universitas</td>
-                        <td>Nama Universitas</td>
-                        <td>2024</td>
-                    </tr>
-                    <tr>
-                        <td>SMA</td>
-                        <td>Nama SMA</td>
-                        <td>2020</td>
-                    </tr>
-                </tbody>
-            </table>
-        </section>
+      <section id="education" class="card-section">
+        <h2 class="section-title">Pendidikan</h2>
+        <div class="table-container">
+          <table>
+            <thead>
+              <tr>
+                <th>Tingkat</th>
+                <th>Nama Institusi</th>
+                <th>Tahun Lulus</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td>S1 Teknik Informatika</td>
+                <td>Institut Teknologi Sumatera</td>
+                <td>-</td>
+              </tr>
+              <tr>
+                <td>Sekolah Menengah Atas</td>
+                <td>SMAIT DAARUL 'ILMI</td>
+                <td>2024</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </section>
 
-        <section id="contact">
-            <h2>Kontak</h2>
-            <p>Anda bisa menghubungi saya melalui:</p>
-            <ul>
-                <li>Email: <a href="mailto:nama@email.com">nama@email.com</a></li>
-                <li>LinkedIn: <a href="#">Link Profil LinkedIn</a></li>
-                <li>GitHub: <a href="#">Link Repositori GitHub</a></li>
-            </ul>
-        </section>
-    </div>
-
-</body>
+      <section id="contact" class="card-section">
+        <h2 class="section-title">Kontak</h2>
+        <p>Silakan hubungi saya melalui:</p>
+        <ul class="contact-list">
+          <li>
+            <a href="syahid2302@gmail.com">
+              <img
+                src="images/EMAIL.svg"
+                alt="Logo Email"
+                class="contact-icon"
+              />
+            </a>
+            <p>syahid2302@gmail.com</p>
+          </li>
+          <li>
+            <a href="https://www.linkedin.com/in/syahid-amanullah/">
+              <img
+                src="images/linkedin.svg"
+                alt="Logo Linkedin"
+                class="contact-icon"
+              />
+            </a>
+            <p>www.linkedin.com/in/syahid-amanullah</p>
+          </li>
+          <li>
+            <a href="https://github.com/syahiddd">
+              <img
+                src="images/github.svg"
+                alt="Logo Email"
+                class="contact-icon"
+              />
+            </a>
+            <p>github.com/syahiddd</p>
+          </li>
+        </ul>
+      </section>
+    </main>
+  </body>
 </html>
